@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\homework\code\min-pandas\min-pandas\main.cpp(64,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\homework\code\min-pandas\min-pandas\main.cpp(65,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  min-pandas.vcxproj -> D:\homework\code\min-pandas\x64\Debug\min-pandas.exe
